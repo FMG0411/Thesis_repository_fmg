@@ -11,3 +11,6 @@ __pycache__/
 # Jupyter
 .ipynb_checkpoints/
 
+Python_Scripts/gene_p_a_csv/
+Python_Scripts/gene_p_a_Rtab/
+Python_Scripts/panqc_output/
